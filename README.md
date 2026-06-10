@@ -36,9 +36,9 @@ I am a BCom graduate with a strong foundation in business processes, ERP systems
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![](https://github-readme-stats.vercel.app/api?username=celeluyanda&show_icons=true&theme=tokyonight&hide_border=true)
 
-![](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true)
+![](https://streak-stats.demolab.com?user=celeluyanda&theme=tokyonight&hide_border=true)
 
 ## 📌 Featured Project
 🚧 Under Construction
